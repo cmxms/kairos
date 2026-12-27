@@ -73,3 +73,7 @@ node --test
 ```
 
 Run `node scripts/prints-bench.mjs` for a separate two-minute synthetic comparison with no broker connection.
+
+## License
+
+MIT. See [LICENSE](LICENSE). The license covers this code only, not Tradier market data. Follow your data provider's terms.
