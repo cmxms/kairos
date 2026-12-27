@@ -1,0 +1,35 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local.json
+*.pem
+*.key
+.mcp.json
+/.local/
+/*-Handoff.md
+
+# Captures, generated reports and SQLite sidecars
+/KairosSPY/
+/data/
+/exports/
+/logs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.parquet
+*.log
+
+# Node, editors and operating systems
+node_modules/
+coverage/
+.npm/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
